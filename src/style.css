@@ -1,0 +1,50 @@
+h1 {
+    text-align: center;
+    color: rgb(60, 60, 234);
+    font-family: cursive;
+
+}
+
+.form {
+    margin: 70px auto;
+    height: 100px;
+    width: 200px;
+    background-color: rgb(230, 224, 224);
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.weather-card {
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+
+label, input {
+    padding: 5px;
+}
+
+button {
+    margin-top: 10px;
+    margin-left: 140px;
+    transform: translateY(0);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+    box-shadow: 0px 8px 20px rgba(59, 130, 246, 0.5);
+    transform: translateY(-3px);
+}
+
+input:focus {
+    border-color: blue;
+    box-shadow: 0px 8px 20px rgba(59, 130, 246, 0.5);
+
+}
